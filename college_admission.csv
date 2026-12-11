@@ -1,0 +1,501 @@
+Student_ID,Gender,Age,Course,12th_Marks,Application_Status,Admission_Year,Location
+1,Female,18,BBA,80,Approved,2023,Coimbatore
+2,Male,21,BCom,83,Approved,2022,Coimbatore
+3,Male,21,BBA,45,Approved,2026,Udumalpet
+4,Female,23,BCA,54,Rejected,2023,Udumalpet
+5,Male,23,BSc Computer Science,61,Approved,2022,Coimbatore
+6,Female,21,BSc Computer Science,64,Approved,2022,Udumalpet
+7,Female,17,BA English,74,Approved,2024,Tiruppur
+8,Male,22,BCA,96,Pending,2022,Pollachi
+9,Male,23,BBA,89,Approved,2022,Udumalpet
+10,Female,18,BSc Computer Science,57,Rejected,2024,Pollachi
+11,Male,21,BBA,82,Approved,2026,Pollachi
+12,Female,22,BA English,50,Rejected,2023,Chennai
+13,Male,18,BCA,93,Rejected,2024,Udumalpet
+14,Female,18,BCom,57,Approved,2025,Udumalpet
+15,Male,22,BA English,49,Approved,2026,Chennai
+16,Female,19,BBA,87,Approved,2023,Tiruppur
+17,Male,23,BCA,71,Approved,2023,Pollachi
+18,Male,20,BCom,90,Approved,2026,Udumalpet
+19,Male,22,BCA,73,Approved,2026,Chennai
+20,Male,19,BCom,89,Approved,2023,Udumalpet
+21,Female,21,BBA,40,Pending,2026,Coimbatore
+22,Male,18,BSc Computer Science,95,Approved,2023,Tiruppur
+23,Male,21,BSc Computer Science,89,Pending,2025,Coimbatore
+24,Female,18,BCA,47,Pending,2023,Tiruppur
+25,Female,23,BCA,100,Approved,2026,Pollachi
+26,Male,19,BA English,48,Rejected,2026,Udumalpet
+27,Male,22,BSc Computer Science,53,Pending,2025,Chennai
+28,Female,17,BBA,68,Pending,2023,Coimbatore
+29,Male,21,BBA,61,Approved,2022,Coimbatore
+30,Male,17,BCA,85,Approved,2024,Coimbatore
+31,Female,18,BA English,72,Approved,2023,Tiruppur
+32,Female,23,BCom,76,Approved,2023,Coimbatore
+33,Female,20,BCom,46,Rejected,2025,Coimbatore
+34,Male,17,BCom,83,Approved,2024,Coimbatore
+35,Female,18,BCom,55,Approved,2023,Chennai
+36,Male,20,BA English,69,Approved,2022,Coimbatore
+37,Male,17,BBA,81,Pending,2023,Udumalpet
+38,Female,17,BBA,71,Approved,2025,Coimbatore
+39,Female,19,BCom,64,Approved,2026,Udumalpet
+40,Male,17,BA English,49,Approved,2026,Coimbatore
+41,Male,21,BCom,87,Approved,2026,Tiruppur
+42,Male,23,BBA,50,Approved,2022,Tiruppur
+43,Male,20,BCA,44,Rejected,2026,Pollachi
+44,Male,20,BA English,77,Approved,2026,Tiruppur
+45,Male,22,BSc Computer Science,60,Pending,2023,Chennai
+46,Female,20,BSc Computer Science,65,Approved,2022,Coimbatore
+47,Male,17,BA English,69,Rejected,2023,Tiruppur
+48,Female,17,BBA,56,Approved,2024,Chennai
+49,Female,21,BA English,50,Rejected,2022,Tiruppur
+50,Male,18,BSc Computer Science,59,Pending,2022,Coimbatore
+51,Female,19,BA English,87,Approved,2023,Chennai
+52,Female,21,BCom,53,Rejected,2024,Coimbatore
+53,Female,17,BCA,45,Rejected,2024,Pollachi
+54,Male,22,BCom,80,Pending,2026,Udumalpet
+55,Male,22,BBA,75,Approved,2026,Coimbatore
+56,Male,20,BBA,93,Approved,2022,Chennai
+57,Male,19,BBA,63,Pending,2023,Coimbatore
+58,Female,21,BBA,62,Rejected,2023,Pollachi
+59,Female,17,BBA,91,Rejected,2024,Udumalpet
+60,Male,19,BBA,91,Approved,2022,Udumalpet
+61,Female,18,BBA,95,Approved,2025,Chennai
+62,Male,18,BCA,59,Pending,2023,Udumalpet
+63,Male,23,BSc Computer Science,61,Approved,2024,Tiruppur
+64,Female,17,BCA,65,Rejected,2024,Pollachi
+65,Female,17,BCA,77,Pending,2026,Udumalpet
+66,Female,20,BA English,62,Rejected,2026,Coimbatore
+67,Male,19,BCA,64,Pending,2025,Coimbatore
+68,Male,19,BCom,73,Pending,2022,Chennai
+69,Male,22,BSc Computer Science,79,Approved,2026,Chennai
+70,Female,22,BSc Computer Science,82,Approved,2026,Pollachi
+71,Female,22,BBA,52,Rejected,2026,Tiruppur
+72,Male,19,BSc Computer Science,59,Rejected,2023,Udumalpet
+73,Female,20,BCom,90,Approved,2025,Pollachi
+74,Male,22,BCA,72,Approved,2024,Tiruppur
+75,Female,17,BBA,82,Approved,2024,Pollachi
+76,Male,17,BBA,91,Approved,2025,Tiruppur
+77,Female,20,BA English,94,Rejected,2023,Udumalpet
+78,Male,22,BCA,71,Approved,2022,Udumalpet
+79,Female,17,BA English,54,Approved,2023,Coimbatore
+80,Female,22,BA English,69,Approved,2026,Tiruppur
+81,Female,21,BA English,60,Pending,2025,Tiruppur
+82,Female,20,BSc Computer Science,68,Pending,2023,Chennai
+83,Female,22,BBA,89,Rejected,2024,Udumalpet
+84,Male,19,BSc Computer Science,44,Rejected,2024,Tiruppur
+85,Male,20,BBA,45,Approved,2023,Coimbatore
+86,Female,20,BCA,66,Rejected,2023,Udumalpet
+87,Male,23,BA English,64,Pending,2025,Udumalpet
+88,Female,23,BCom,40,Pending,2025,Tiruppur
+89,Male,20,BBA,87,Approved,2024,Udumalpet
+90,Female,22,BCom,71,Approved,2023,Udumalpet
+91,Male,20,BA English,98,Approved,2026,Coimbatore
+92,Male,23,BCom,45,Rejected,2023,Coimbatore
+93,Male,20,BSc Computer Science,56,Rejected,2024,Udumalpet
+94,Female,19,BCA,57,Rejected,2025,Coimbatore
+95,Female,18,BCA,87,Approved,2022,Coimbatore
+96,Male,21,BBA,100,Approved,2023,Pollachi
+97,Male,20,BSc Computer Science,70,Approved,2024,Pollachi
+98,Male,23,BBA,78,Approved,2024,Coimbatore
+99,Female,21,BCom,77,Approved,2025,Pollachi
+100,Male,17,BSc Computer Science,44,Rejected,2026,Coimbatore
+101,Male,19,BA English,90,Pending,2025,Chennai
+102,Female,17,BCom,44,Rejected,2025,Coimbatore
+103,Female,22,BBA,67,Pending,2025,Pollachi
+104,Female,21,BA English,86,Approved,2025,Udumalpet
+105,Female,19,BBA,67,Pending,2022,Chennai
+106,Female,21,BA English,96,Approved,2025,Chennai
+107,Female,18,BCom,41,Rejected,2023,Chennai
+108,Female,21,BSc Computer Science,91,Approved,2026,Coimbatore
+109,Male,18,BCom,73,Pending,2025,Tiruppur
+110,Female,22,BCom,88,Approved,2025,Coimbatore
+111,Female,22,BBA,45,Approved,2024,Tiruppur
+112,Female,20,BA English,63,Rejected,2024,Chennai
+113,Female,19,BBA,84,Approved,2022,Pollachi
+114,Male,18,BBA,60,Approved,2025,Chennai
+115,Female,17,BBA,86,Approved,2024,Pollachi
+116,Male,22,BA English,63,Approved,2023,Chennai
+117,Female,22,BBA,42,Pending,2025,Coimbatore
+118,Female,20,BCom,95,Approved,2025,Chennai
+119,Female,23,BCom,51,Pending,2022,Coimbatore
+120,Male,18,BBA,65,Rejected,2026,Chennai
+121,Male,21,BCom,45,Pending,2026,Tiruppur
+122,Female,20,BCom,90,Approved,2024,Tiruppur
+123,Male,21,BCA,67,Rejected,2023,Pollachi
+124,Male,18,BBA,56,Rejected,2026,Coimbatore
+125,Female,22,BA English,50,Approved,2025,Chennai
+126,Female,22,BCom,42,Approved,2022,Pollachi
+127,Male,20,BCA,99,Approved,2026,Pollachi
+128,Female,23,BBA,81,Approved,2022,Coimbatore
+129,Female,20,BCA,50,Rejected,2025,Chennai
+130,Female,21,BA English,84,Approved,2025,Udumalpet
+131,Female,22,BSc Computer Science,45,Rejected,2026,Chennai
+132,Male,23,BSc Computer Science,41,Approved,2026,Coimbatore
+133,Female,21,BCom,88,Rejected,2024,Pollachi
+134,Female,17,BCom,77,Approved,2024,Udumalpet
+135,Male,23,BBA,61,Rejected,2024,Udumalpet
+136,Female,23,BA English,84,Approved,2022,Udumalpet
+137,Female,17,BCom,45,Rejected,2026,Coimbatore
+138,Female,20,BCA,82,Pending,2023,Tiruppur
+139,Female,22,BCom,63,Rejected,2022,Pollachi
+140,Female,20,BCom,57,Rejected,2022,Coimbatore
+141,Male,22,BBA,80,Approved,2024,Tiruppur
+142,Male,18,BCA,40,Rejected,2025,Coimbatore
+143,Female,22,BSc Computer Science,81,Rejected,2026,Chennai
+144,Female,18,BCom,66,Pending,2026,Pollachi
+145,Male,23,BCA,64,Approved,2024,Udumalpet
+146,Female,23,BCA,61,Pending,2024,Chennai
+147,Female,23,BBA,93,Approved,2025,Tiruppur
+148,Female,20,BSc Computer Science,70,Approved,2023,Pollachi
+149,Female,17,BSc Computer Science,76,Approved,2025,Udumalpet
+150,Male,20,BCA,64,Pending,2023,Tiruppur
+151,Male,23,BCom,77,Approved,2022,Tiruppur
+152,Male,20,BBA,98,Approved,2022,Udumalpet
+153,Female,21,BCom,90,Pending,2022,Chennai
+154,Female,19,BCom,94,Approved,2026,Coimbatore
+155,Female,18,BCA,79,Approved,2025,Coimbatore
+156,Male,20,BBA,88,Approved,2024,Coimbatore
+157,Male,19,BSc Computer Science,42,Rejected,2024,Udumalpet
+158,Female,21,BBA,49,Approved,2023,Pollachi
+159,Female,21,BBA,45,Rejected,2025,Tiruppur
+160,Female,20,BSc Computer Science,49,Approved,2022,Udumalpet
+161,Male,17,BCom,97,Approved,2024,Tiruppur
+162,Female,22,BSc Computer Science,59,Rejected,2025,Chennai
+163,Female,17,BBA,52,Pending,2025,Tiruppur
+164,Female,17,BCom,62,Rejected,2024,Coimbatore
+165,Male,21,BCom,76,Pending,2024,Pollachi
+166,Male,22,BBA,78,Rejected,2026,Chennai
+167,Male,22,BCA,83,Rejected,2022,Chennai
+168,Female,22,BBA,90,Approved,2022,Chennai
+169,Male,18,BBA,60,Rejected,2026,Chennai
+170,Female,23,BBA,73,Approved,2024,Udumalpet
+171,Female,23,BCA,91,Approved,2025,Coimbatore
+172,Male,23,BCom,49,Rejected,2026,Chennai
+173,Male,19,BA English,45,Rejected,2022,Udumalpet
+174,Female,21,BCom,63,Rejected,2024,Coimbatore
+175,Male,21,BA English,83,Approved,2024,Tiruppur
+176,Female,22,BSc Computer Science,54,Rejected,2025,Coimbatore
+177,Male,19,BCom,48,Approved,2022,Coimbatore
+178,Male,20,BCom,55,Pending,2024,Tiruppur
+179,Male,20,BCA,66,Rejected,2025,Tiruppur
+180,Female,17,BSc Computer Science,66,Pending,2023,Udumalpet
+181,Female,17,BSc Computer Science,68,Pending,2026,Chennai
+182,Male,17,BCom,43,Rejected,2022,Pollachi
+183,Male,17,BSc Computer Science,81,Approved,2023,Pollachi
+184,Male,23,BA English,90,Approved,2023,Tiruppur
+185,Male,19,BBA,53,Pending,2026,Coimbatore
+186,Male,18,BA English,57,Pending,2024,Pollachi
+187,Male,18,BCA,47,Rejected,2024,Pollachi
+188,Male,19,BCA,77,Approved,2023,Udumalpet
+189,Male,20,BCom,73,Approved,2024,Tiruppur
+190,Male,21,BCA,77,Approved,2026,Chennai
+191,Male,17,BCom,69,Rejected,2025,Udumalpet
+192,Female,17,BCA,83,Approved,2024,Tiruppur
+193,Female,21,BA English,49,Approved,2026,Chennai
+194,Female,20,BA English,64,Pending,2026,Udumalpet
+195,Male,23,BA English,46,Rejected,2023,Udumalpet
+196,Female,19,BCom,68,Pending,2025,Udumalpet
+197,Female,19,BSc Computer Science,86,Approved,2024,Pollachi
+198,Male,17,BCA,83,Pending,2022,Udumalpet
+199,Female,23,BBA,46,Rejected,2026,Coimbatore
+200,Female,22,BCA,77,Pending,2025,Chennai
+201,Female,23,BCA,95,Approved,2024,Tiruppur
+202,Male,18,BCom,59,Rejected,2023,Coimbatore
+203,Female,17,BSc Computer Science,62,Pending,2026,Pollachi
+204,Male,21,BSc Computer Science,91,Approved,2022,Pollachi
+205,Female,19,BSc Computer Science,57,Rejected,2022,Pollachi
+206,Female,17,BBA,95,Approved,2022,Coimbatore
+207,Female,20,BCom,87,Approved,2024,Pollachi
+208,Female,23,BA English,63,Rejected,2026,Coimbatore
+209,Male,23,BA English,96,Approved,2022,Coimbatore
+210,Female,20,BA English,57,Rejected,2025,Udumalpet
+211,Male,19,BCom,57,Approved,2022,Chennai
+212,Female,21,BSc Computer Science,83,Approved,2022,Pollachi
+213,Male,17,BBA,65,Pending,2024,Pollachi
+214,Female,19,BSc Computer Science,89,Approved,2022,Coimbatore
+215,Male,18,BCom,71,Approved,2026,Pollachi
+216,Female,17,BCom,72,Approved,2022,Udumalpet
+217,Male,23,BSc Computer Science,41,Rejected,2026,Udumalpet
+218,Female,19,BCA,76,Approved,2025,Coimbatore
+219,Female,23,BSc Computer Science,60,Approved,2022,Udumalpet
+220,Female,21,BCom,94,Approved,2026,Coimbatore
+221,Female,18,BSc Computer Science,65,Pending,2023,Coimbatore
+222,Male,23,BSc Computer Science,72,Approved,2024,Pollachi
+223,Female,18,BBA,55,Approved,2026,Pollachi
+224,Male,18,BCom,88,Rejected,2025,Tiruppur
+225,Female,23,BSc Computer Science,88,Approved,2023,Udumalpet
+226,Female,23,BSc Computer Science,44,Rejected,2026,Coimbatore
+227,Female,20,BCom,62,Rejected,2022,Coimbatore
+228,Male,22,BCA,63,Pending,2026,Tiruppur
+229,Male,20,BA English,72,Approved,2023,Chennai
+230,Male,17,BCom,78,Approved,2022,Chennai
+231,Male,17,BBA,85,Approved,2025,Udumalpet
+232,Male,19,BSc Computer Science,73,Approved,2024,Udumalpet
+233,Male,23,BSc Computer Science,66,Rejected,2022,Chennai
+234,Female,19,BSc Computer Science,46,Rejected,2026,Pollachi
+235,Male,19,BSc Computer Science,61,Approved,2025,Pollachi
+236,Male,19,BA English,78,Approved,2025,Chennai
+237,Male,22,BCom,92,Approved,2026,Chennai
+238,Male,18,BSc Computer Science,41,Rejected,2025,Pollachi
+239,Male,17,BSc Computer Science,54,Pending,2022,Tiruppur
+240,Male,22,BSc Computer Science,89,Approved,2026,Pollachi
+241,Male,18,BA English,78,Approved,2023,Udumalpet
+242,Male,20,BA English,42,Rejected,2024,Udumalpet
+243,Female,23,BCom,54,Rejected,2023,Chennai
+244,Female,20,BSc Computer Science,83,Pending,2025,Tiruppur
+245,Male,23,BBA,73,Approved,2026,Pollachi
+246,Female,23,BSc Computer Science,95,Approved,2026,Coimbatore
+247,Male,19,BCA,85,Rejected,2023,Chennai
+248,Male,23,BCom,68,Pending,2022,Pollachi
+249,Female,17,BCom,92,Approved,2022,Udumalpet
+250,Female,17,BSc Computer Science,72,Approved,2023,Coimbatore
+251,Female,23,BBA,60,Pending,2023,Coimbatore
+252,Female,22,BBA,58,Pending,2025,Udumalpet
+253,Male,17,BSc Computer Science,79,Approved,2023,Pollachi
+254,Female,17,BSc Computer Science,75,Pending,2023,Chennai
+255,Female,22,BA English,47,Approved,2025,Coimbatore
+256,Female,21,BA English,47,Pending,2022,Tiruppur
+257,Male,19,BCom,76,Approved,2022,Tiruppur
+258,Female,18,BCA,62,Approved,2026,Chennai
+259,Male,20,BCom,44,Pending,2022,Udumalpet
+260,Male,19,BCA,63,Approved,2024,Pollachi
+261,Male,23,BA English,86,Approved,2024,Pollachi
+262,Female,23,BBA,42,Rejected,2025,Udumalpet
+263,Male,17,BCom,80,Approved,2022,Chennai
+264,Male,17,BSc Computer Science,52,Approved,2024,Tiruppur
+265,Female,19,BCA,65,Pending,2023,Chennai
+266,Male,23,BSc Computer Science,62,Pending,2024,Coimbatore
+267,Female,22,BCom,91,Approved,2025,Chennai
+268,Female,19,BA English,51,Rejected,2024,Coimbatore
+269,Female,21,BBA,86,Approved,2026,Chennai
+270,Female,22,BSc Computer Science,60,Approved,2024,Udumalpet
+271,Male,22,BCom,78,Approved,2024,Udumalpet
+272,Female,21,BCom,42,Rejected,2024,Coimbatore
+273,Female,19,BA English,44,Rejected,2023,Coimbatore
+274,Female,17,BBA,49,Pending,2022,Pollachi
+275,Female,20,BA English,89,Approved,2022,Tiruppur
+276,Female,19,BCom,49,Rejected,2022,Tiruppur
+277,Female,19,BSc Computer Science,48,Rejected,2023,Coimbatore
+278,Female,21,BCom,41,Rejected,2026,Coimbatore
+279,Female,18,BA English,56,Rejected,2024,Udumalpet
+280,Male,20,BBA,52,Approved,2025,Coimbatore
+281,Female,22,BSc Computer Science,91,Approved,2022,Tiruppur
+282,Female,23,BBA,74,Approved,2023,Chennai
+283,Male,23,BBA,72,Approved,2023,Udumalpet
+284,Female,20,BA English,41,Rejected,2023,Tiruppur
+285,Female,20,BCom,96,Approved,2026,Udumalpet
+286,Male,18,BSc Computer Science,89,Approved,2022,Udumalpet
+287,Female,18,BA English,69,Rejected,2026,Pollachi
+288,Female,21,BCA,89,Pending,2022,Tiruppur
+289,Male,19,BBA,49,Rejected,2024,Tiruppur
+290,Male,19,BBA,97,Approved,2026,Chennai
+291,Male,21,BBA,48,Rejected,2026,Tiruppur
+292,Female,23,BA English,49,Approved,2022,Coimbatore
+293,Female,22,BBA,45,Approved,2026,Udumalpet
+294,Female,22,BA English,79,Approved,2024,Chennai
+295,Female,19,BCom,70,Approved,2022,Coimbatore
+296,Female,20,BBA,50,Rejected,2024,Tiruppur
+297,Female,22,BSc Computer Science,49,Rejected,2025,Pollachi
+298,Male,19,BBA,88,Approved,2025,Coimbatore
+299,Male,17,BCA,57,Rejected,2024,Udumalpet
+300,Male,23,BBA,95,Approved,2024,Tiruppur
+301,Male,20,BA English,86,Approved,2025,Udumalpet
+302,Male,17,BCom,96,Approved,2026,Udumalpet
+303,Female,17,BCA,55,Approved,2024,Udumalpet
+304,Female,19,BA English,78,Pending,2022,Coimbatore
+305,Female,22,BSc Computer Science,67,Approved,2025,Chennai
+306,Male,19,BA English,42,Rejected,2024,Coimbatore
+307,Female,23,BA English,64,Rejected,2026,Coimbatore
+308,Female,19,BSc Computer Science,48,Pending,2026,Chennai
+309,Female,21,BCA,88,Approved,2022,Coimbatore
+310,Female,21,BCom,48,Rejected,2023,Tiruppur
+311,Female,21,BSc Computer Science,97,Approved,2023,Udumalpet
+312,Female,21,BSc Computer Science,79,Approved,2026,Tiruppur
+313,Female,20,BCA,74,Approved,2024,Chennai
+314,Female,21,BSc Computer Science,83,Approved,2022,Tiruppur
+315,Male,22,BCA,70,Approved,2026,Udumalpet
+316,Female,18,BBA,50,Rejected,2022,Tiruppur
+317,Male,17,BCom,100,Approved,2024,Udumalpet
+318,Male,20,BA English,49,Rejected,2026,Udumalpet
+319,Male,22,BBA,95,Rejected,2026,Pollachi
+320,Female,21,BCom,75,Approved,2024,Pollachi
+321,Female,21,BSc Computer Science,69,Pending,2024,Tiruppur
+322,Male,19,BA English,70,Approved,2024,Pollachi
+323,Female,23,BSc Computer Science,100,Pending,2023,Udumalpet
+324,Female,19,BCA,60,Rejected,2026,Tiruppur
+325,Female,23,BSc Computer Science,64,Pending,2023,Chennai
+326,Male,19,BCom,42,Approved,2024,Udumalpet
+327,Female,21,BSc Computer Science,53,Approved,2023,Coimbatore
+328,Male,18,BCA,79,Approved,2026,Pollachi
+329,Male,20,BSc Computer Science,80,Approved,2025,Coimbatore
+330,Male,21,BBA,83,Rejected,2025,Udumalpet
+331,Female,19,BSc Computer Science,70,Approved,2022,Coimbatore
+332,Male,18,BCom,81,Approved,2023,Coimbatore
+333,Female,18,BSc Computer Science,93,Approved,2022,Coimbatore
+334,Male,19,BSc Computer Science,59,Rejected,2025,Tiruppur
+335,Male,23,BA English,73,Approved,2025,Chennai
+336,Female,18,BCom,52,Pending,2024,Pollachi
+337,Female,21,BBA,40,Rejected,2023,Tiruppur
+338,Female,23,BCom,94,Approved,2026,Chennai
+339,Male,18,BBA,45,Rejected,2025,Chennai
+340,Female,20,BBA,99,Approved,2025,Chennai
+341,Male,19,BSc Computer Science,61,Rejected,2023,Coimbatore
+342,Female,18,BCom,82,Approved,2026,Chennai
+343,Female,19,BA English,84,Approved,2023,Pollachi
+344,Female,22,BA English,48,Rejected,2024,Udumalpet
+345,Female,23,BA English,84,Approved,2023,Pollachi
+346,Male,21,BCom,83,Rejected,2026,Chennai
+347,Male,17,BA English,44,Pending,2026,Pollachi
+348,Male,19,BA English,76,Approved,2025,Coimbatore
+349,Female,17,BA English,83,Approved,2025,Coimbatore
+350,Female,20,BA English,69,Approved,2022,Tiruppur
+351,Female,22,BCA,69,Rejected,2025,Chennai
+352,Male,21,BCA,92,Approved,2022,Udumalpet
+353,Male,17,BCom,62,Rejected,2022,Chennai
+354,Male,23,BCom,66,Approved,2024,Udumalpet
+355,Female,20,BCA,68,Pending,2026,Pollachi
+356,Male,18,BA English,81,Pending,2025,Tiruppur
+357,Male,23,BCA,48,Rejected,2022,Chennai
+358,Female,21,BCom,69,Rejected,2023,Pollachi
+359,Female,18,BCA,69,Rejected,2022,Udumalpet
+360,Male,18,BBA,79,Rejected,2022,Coimbatore
+361,Male,18,BCA,78,Approved,2025,Udumalpet
+362,Male,18,BA English,54,Rejected,2024,Pollachi
+363,Female,21,BA English,92,Pending,2024,Pollachi
+364,Male,20,BSc Computer Science,59,Pending,2024,Coimbatore
+365,Male,22,BCom,75,Pending,2026,Udumalpet
+366,Female,23,BA English,43,Pending,2024,Udumalpet
+367,Female,18,BA English,66,Approved,2025,Pollachi
+368,Male,23,BCom,94,Approved,2022,Tiruppur
+369,Male,20,BBA,66,Pending,2024,Pollachi
+370,Female,23,BSc Computer Science,61,Rejected,2022,Tiruppur
+371,Male,19,BCom,86,Rejected,2026,Tiruppur
+372,Male,23,BA English,42,Pending,2026,Pollachi
+373,Female,19,BCA,70,Approved,2023,Pollachi
+374,Female,18,BA English,87,Approved,2023,Udumalpet
+375,Female,23,BSc Computer Science,98,Approved,2025,Udumalpet
+376,Female,19,BSc Computer Science,74,Approved,2026,Udumalpet
+377,Female,23,BSc Computer Science,69,Approved,2023,Chennai
+378,Male,22,BBA,60,Rejected,2022,Chennai
+379,Female,19,BBA,75,Pending,2023,Chennai
+380,Male,20,BA English,54,Rejected,2024,Chennai
+381,Female,20,BBA,88,Rejected,2024,Pollachi
+382,Female,18,BA English,48,Rejected,2022,Tiruppur
+383,Male,23,BCA,42,Pending,2022,Udumalpet
+384,Male,17,BBA,48,Pending,2022,Pollachi
+385,Male,21,BA English,72,Approved,2025,Udumalpet
+386,Female,17,BCA,41,Approved,2026,Chennai
+387,Male,21,BCom,74,Pending,2023,Coimbatore
+388,Male,18,BBA,98,Approved,2026,Tiruppur
+389,Female,23,BCom,56,Pending,2022,Chennai
+390,Male,22,BBA,65,Rejected,2024,Coimbatore
+391,Male,17,BCom,81,Pending,2025,Udumalpet
+392,Male,22,BBA,75,Approved,2022,Udumalpet
+393,Female,21,BCA,94,Approved,2026,Coimbatore
+394,Female,19,BCA,54,Approved,2022,Chennai
+395,Male,18,BSc Computer Science,97,Approved,2022,Pollachi
+396,Female,17,BSc Computer Science,77,Approved,2023,Tiruppur
+397,Female,22,BA English,55,Rejected,2024,Udumalpet
+398,Male,21,BSc Computer Science,88,Approved,2022,Coimbatore
+399,Male,19,BA English,67,Approved,2026,Tiruppur
+400,Female,17,BSc Computer Science,65,Pending,2025,Udumalpet
+401,Female,20,BBA,54,Rejected,2026,Udumalpet
+402,Female,23,BBA,45,Rejected,2022,Coimbatore
+403,Male,22,BCom,57,Approved,2024,Chennai
+404,Female,20,BSc Computer Science,46,Approved,2024,Coimbatore
+405,Female,20,BA English,48,Approved,2026,Tiruppur
+406,Male,19,BA English,66,Approved,2022,Tiruppur
+407,Female,17,BSc Computer Science,78,Rejected,2025,Udumalpet
+408,Male,21,BA English,89,Approved,2023,Udumalpet
+409,Female,19,BCom,50,Approved,2023,Coimbatore
+410,Female,19,BCom,50,Rejected,2022,Chennai
+411,Female,21,BA English,56,Pending,2023,Udumalpet
+412,Male,20,BSc Computer Science,46,Approved,2026,Udumalpet
+413,Female,19,BCom,91,Pending,2026,Pollachi
+414,Male,20,BSc Computer Science,59,Rejected,2023,Udumalpet
+415,Female,21,BBA,60,Approved,2024,Udumalpet
+416,Female,19,BCA,57,Pending,2026,Pollachi
+417,Male,22,BA English,77,Pending,2022,Udumalpet
+418,Female,23,BSc Computer Science,100,Approved,2022,Udumalpet
+419,Female,18,BSc Computer Science,83,Approved,2023,Udumalpet
+420,Female,21,BCom,90,Approved,2026,Udumalpet
+421,Female,21,BCA,74,Approved,2024,Tiruppur
+422,Male,17,BBA,78,Approved,2024,Pollachi
+423,Female,23,BSc Computer Science,81,Approved,2025,Coimbatore
+424,Male,21,BA English,40,Approved,2026,Tiruppur
+425,Female,19,BCom,84,Approved,2025,Tiruppur
+426,Female,17,BCom,84,Approved,2022,Chennai
+427,Male,17,BBA,66,Pending,2024,Chennai
+428,Male,21,BCom,61,Rejected,2024,Udumalpet
+429,Female,19,BCA,46,Rejected,2024,Coimbatore
+430,Male,23,BSc Computer Science,91,Approved,2022,Pollachi
+431,Male,21,BBA,99,Pending,2026,Pollachi
+432,Female,18,BCom,61,Rejected,2023,Pollachi
+433,Female,17,BA English,80,Approved,2023,Udumalpet
+434,Male,22,BBA,77,Approved,2023,Chennai
+435,Male,21,BCA,88,Approved,2026,Pollachi
+436,Female,17,BSc Computer Science,63,Rejected,2025,Tiruppur
+437,Female,21,BCom,80,Approved,2026,Coimbatore
+438,Female,21,BBA,62,Rejected,2024,Tiruppur
+439,Male,19,BCA,77,Approved,2023,Chennai
+440,Male,21,BCom,47,Approved,2025,Tiruppur
+441,Female,18,BCom,48,Rejected,2026,Pollachi
+442,Female,18,BBA,75,Approved,2024,Udumalpet
+443,Female,17,BCom,79,Approved,2023,Pollachi
+444,Female,20,BCom,92,Approved,2025,Udumalpet
+445,Male,23,BBA,71,Approved,2024,Coimbatore
+446,Female,18,BCom,57,Approved,2026,Udumalpet
+447,Male,19,BA English,75,Approved,2024,Tiruppur
+448,Female,21,BBA,92,Rejected,2025,Coimbatore
+449,Male,19,BCA,87,Rejected,2025,Chennai
+450,Male,20,BCA,62,Pending,2023,Pollachi
+451,Female,23,BA English,91,Approved,2025,Pollachi
+452,Male,23,BBA,79,Approved,2022,Tiruppur
+453,Male,19,BSc Computer Science,62,Rejected,2024,Tiruppur
+454,Male,18,BCom,57,Pending,2022,Chennai
+455,Male,18,BBA,95,Approved,2024,Pollachi
+456,Female,20,BBA,88,Rejected,2026,Chennai
+457,Female,17,BCA,80,Approved,2025,Tiruppur
+458,Female,20,BCom,87,Approved,2024,Tiruppur
+459,Male,22,BCom,40,Pending,2024,Coimbatore
+460,Male,20,BBA,90,Approved,2025,Chennai
+461,Female,21,BA English,60,Pending,2023,Tiruppur
+462,Female,22,BCA,94,Approved,2022,Coimbatore
+463,Female,17,BCA,80,Rejected,2023,Udumalpet
+464,Female,18,BBA,69,Approved,2024,Pollachi
+465,Female,17,BSc Computer Science,95,Pending,2024,Coimbatore
+466,Male,17,BCom,63,Rejected,2024,Pollachi
+467,Male,17,BBA,67,Rejected,2025,Coimbatore
+468,Female,17,BCA,48,Rejected,2024,Coimbatore
+469,Male,20,BCA,95,Approved,2023,Udumalpet
+470,Male,17,BSc Computer Science,45,Rejected,2024,Chennai
+471,Male,22,BBA,48,Rejected,2022,Tiruppur
+472,Male,20,BSc Computer Science,76,Approved,2023,Pollachi
+473,Female,23,BBA,98,Approved,2022,Coimbatore
+474,Female,19,BCom,48,Rejected,2024,Pollachi
+475,Male,18,BA English,55,Approved,2026,Tiruppur
+476,Male,23,BSc Computer Science,86,Approved,2023,Tiruppur
+477,Female,19,BCA,78,Approved,2023,Udumalpet
+478,Female,22,BA English,64,Approved,2022,Tiruppur
+479,Female,19,BBA,96,Pending,2025,Tiruppur
+480,Male,23,BCom,66,Rejected,2022,Coimbatore
+481,Female,18,BCA,77,Approved,2022,Udumalpet
+482,Female,20,BCom,72,Approved,2022,Tiruppur
+483,Female,17,BSc Computer Science,74,Approved,2022,Tiruppur
+484,Male,21,BSc Computer Science,98,Approved,2025,Tiruppur
+485,Male,19,BCom,80,Rejected,2023,Coimbatore
+486,Female,17,BCom,55,Approved,2026,Tiruppur
+487,Male,17,BCA,43,Rejected,2023,Coimbatore
+488,Female,21,BA English,50,Rejected,2024,Pollachi
+489,Female,22,BCA,63,Approved,2022,Chennai
+490,Male,19,BA English,91,Approved,2022,Udumalpet
+491,Male,20,BA English,69,Rejected,2023,Chennai
+492,Male,21,BCA,50,Approved,2023,Tiruppur
+493,Male,18,BCA,40,Approved,2025,Chennai
+494,Male,23,BCA,64,Pending,2026,Udumalpet
+495,Female,22,BSc Computer Science,54,Rejected,2024,Coimbatore
+496,Male,18,BBA,76,Approved,2026,Coimbatore
+497,Female,23,BSc Computer Science,65,Approved,2024,Chennai
+498,Male,19,BBA,45,Rejected,2024,Tiruppur
+499,Male,20,BSc Computer Science,90,Approved,2026,Udumalpet
+500,Male,18,BCA,89,Rejected,2025,Coimbatore
